@@ -1,7 +1,7 @@
-# Gestão de resíduos Sólidos
+# Registros de uso de IA
 
 ## Descrição
-Atividade 1 de backend com **CRUDS** e Banco de Dados
+Atividade 2 de backend com **CRUDS** e Banco de Dados
 
 ## Diagrama de classes
 ![Imagem](./docs/der_uso_ia.png)
