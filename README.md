@@ -5,6 +5,7 @@ Atividade 2 de backend com **CRUDS** e Banco de Dados
 
 ## Diagrama de classes
 ![Imagem](./docs/der_uso_ia.png)
+![Imagem](./docs/diagrama_classe.png)
 
 ## Tecnologias
 - Node modules
